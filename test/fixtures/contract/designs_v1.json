@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "designs": {
+    "contract_clock_minimal_digital": {
+      "schemaVersion": 1,
+      "id": "contract_clock_minimal_digital",
+      "widgetId": "clock_minimal_digital",
+      "type": "digitalClock",
+      "size": "small",
+      "name": "Night clock",
+      "glass": {
+        "tint": "#FFFFFFFF",
+        "opacity": 0.16,
+        "blur": 20.0,
+        "borderEnabled": true,
+        "borderOpacity": 0.22,
+        "borderWidth": 1.0,
+        "cornerRadius": 24.0,
+        "shadowEnabled": true,
+        "shadowOpacity": 0.18,
+        "gradientEnabled": false,
+        "gradientColor": "#FF8B6CFF"
+      },
+      "colors": {
+        "text": "#FF38C6F4",
+        "secondaryText": "#B3FFFFFF",
+        "accent": "#FF8B6CFF"
+      },
+      "typography": {
+        "font": "serif",
+        "weight": "bold",
+        "scale": 1.2
+      },
+      "layout": {
+        "alignment": "end",
+        "padding": 16.0,
+        "iconStyle": "outlined",
+        "style": "compact"
+      },
+      "options": {
+        "timeFormat": "h24",
+        "showSeconds": true,
+        "showDate": true,
+        "timeZones": [
+          "Europe/London",
+          "Asia/Tokyo"
+        ],
+        "kind": "clock"
+      },
+      "updatedAt": "2026-03-14T09:41:00.000Z"
+    },
+    "contract_clock_date_time": {
+      "schemaVersion": 1,
+      "id": "contract_clock_date_time",
+      "widgetId": "clock_date_time",
+      "type": "date",
+      "size": "small",
+      "name": "Desk",
+      "glass": {
+        "tint": "#FFFFFFFF",
+        "opacity": 0.16,
+        "blur": 20.0,
+        "borderEnabled": true,
+        "borderOpacity": 0.22,
+        "borderWidth": 1.0,
+        "cornerRadius": 24.0,
+        "shadowEnabled": true,
+        "shadowOpacity": 0.18,
+        "gradientEnabled": false,
+        "gradientColor": "#FF8B6CFF"
+      },
+      "colors": {
+        "text": "#FFFFFFFF",
+        "secondaryText": "#B3FFFFFF",
+        "accent": "#FF8B6CFF"
+      },
+      "typography": {
+        "font": "system",
+        "weight": "regular",
+        "scale": 1.0
+      },
+      "layout": {
+        "alignment": "start",
+        "padding": 16.0,
+        "iconStyle": "outlined",
+        "style": "standard"
+      },
+      "options": {
+        "timeFormat": "system",
+        "showSeconds": false,
+        "showDate": true,
+        "timeZones": [
+          "Europe/London",
+          "Asia/Tokyo"
+        ],
+        "kind": "clock"
+      },
+      "updatedAt": "2026-03-14T09:41:00.000Z"
+    },
+    "contract_battery_ring": {
+      "schemaVersion": 1,
+      "id": "contract_battery_ring",
+      "widgetId": "battery_ring",
+      "type": "battery",
+      "size": "small",
+      "name": "Battery Ring",
+      "glass": {
+        "tint": "#FFFFFFFF",
+        "opacity": 0.4,
+        "blur": 20.0,
+        "borderEnabled": true,
+        "borderOpacity": 0.22,
+        "borderWidth": 1.0,
+        "cornerRadius": 12.0,
+        "shadowEnabled": true,
+        "shadowOpacity": 0.18,
+        "gradientEnabled": false,
+        "gradientColor": "#FF8B6CFF"
+      },
+      "colors": {
+        "text": "#FFFFFFFF",
+        "secondaryText": "#B3FFFFFF",
+        "accent": "#FF8B6CFF"
+      },
+      "typography": {
+        "font": "system",
+        "weight": "regular",
+        "scale": 1.0
+      },
+      "layout": {
+        "alignment": "center",
+        "padding": 16.0,
+        "iconStyle": "outlined",
+        "style": "standard"
+      },
+      "options": {
+        "display": "ring",
+        "showChargingStatus": false,
+        "kind": "battery"
+      },
+      "updatedAt": "2026-03-14T09:41:00.000Z"
+    },
+    "contract_weather_current": {
+      "schemaVersion": 1,
+      "id": "contract_weather_current",
+      "widgetId": "weather_current",
+      "type": "weather",
+      "size": "small",
+      "name": "Current Weather",
+      "glass": {
+        "tint": "#FFFFFFFF",
+        "opacity": 0.16,
+        "blur": 20.0,
+        "borderEnabled": true,
+        "borderOpacity": 0.22,
+        "borderWidth": 1.0,
+        "cornerRadius": 24.0,
+        "shadowEnabled": true,
+        "shadowOpacity": 0.18,
+        "gradientEnabled": false,
+        "gradientColor": "#FF8B6CFF"
+      },
+      "colors": {
+        "text": "#FFFFFFFF",
+        "secondaryText": "#B3FFFFFF",
+        "accent": "#FF8B6CFF"
+      },
+      "typography": {
+        "font": "system",
+        "weight": "regular",
+        "scale": 1.0
+      },
+      "layout": {
+        "alignment": "start",
+        "padding": 16.0,
+        "iconStyle": "outlined",
+        "style": "standard"
+      },
+      "options": {
+        "unit": "fahrenheit",
+        "showCondition": true,
+        "showForecast": false,
+        "showHighLow": true,
+        "useDeviceLocation": false,
+        "placeName": "Oslo",
+        "placeCountry": "NO",
+        "latitude": 59.91,
+        "longitude": 10.75,
+        "kind": "weather"
+      },
+      "updatedAt": "2026-03-14T09:41:00.000Z"
+    },
+    "contract_calendar_upcoming": {
+      "schemaVersion": 1,
+      "id": "contract_calendar_upcoming",
+      "widgetId": "calendar_upcoming",
+      "type": "calendar",
+      "size": "medium",
+      "name": "Upcoming Events",
+      "glass": {
+        "tint": "#FFFFFFFF",
+        "opacity": 0.16,
+        "blur": 20.0,
+        "borderEnabled": true,
+        "borderOpacity": 0.22,
+        "borderWidth": 1.0,
+        "cornerRadius": 24.0,
+        "shadowEnabled": true,
+        "shadowOpacity": 0.18,
+        "gradientEnabled": false,
+        "gradientColor": "#FF8B6CFF"
+      },
+      "colors": {
+        "text": "#FFFFFFFF",
+        "secondaryText": "#B3FFFFFF",
+        "accent": "#FF8B6CFF"
+      },
+      "typography": {
+        "font": "system",
+        "weight": "regular",
+        "scale": 1.0
+      },
+      "layout": {
+        "alignment": "start",
+        "padding": 16.0,
+        "iconStyle": "outlined",
+        "style": "standard"
+      },
+      "options": {
+        "view": "agenda",
+        "maxEvents": 4,
+        "weekStartsMonday": false,
+        "kind": "calendar"
+      },
+      "updatedAt": "2026-03-14T09:41:00.000Z"
+    },
+    "contract_photo_collage": {
+      "schemaVersion": 1,
+      "id": "contract_photo_collage",
+      "widgetId": "photo_collage",
+      "type": "photo",
+      "size": "medium",
+      "name": "Photo Collage",
+      "glass": {
+        "tint": "#FFFFFFFF",
+        "opacity": 0.16,
+        "blur": 20.0,
+        "borderEnabled": true,
+        "borderOpacity": 0.22,
+        "borderWidth": 1.0,
+        "cornerRadius": 24.0,
+        "shadowEnabled": true,
+        "shadowOpacity": 0.18,
+        "gradientEnabled": false,
+        "gradientColor": "#FF8B6CFF"
+      },
+      "colors": {
+        "text": "#FFFFFFFF",
+        "secondaryText": "#B3FFFFFF",
+        "accent": "#FF8B6CFF"
+      },
+      "typography": {
+        "font": "system",
+        "weight": "regular",
+        "scale": 1.0
+      },
+      "layout": {
+        "alignment": "start",
+        "padding": 16.0,
+        "iconStyle": "outlined",
+        "style": "standard"
+      },
+      "options": {
+        "photoCount": 4,
+        "photos": [
+          "a.jpg",
+          "b.jpg"
+        ],
+        "kind": "photo"
+      },
+      "updatedAt": "2026-03-14T09:41:00.000Z"
+    }
+  }
+}

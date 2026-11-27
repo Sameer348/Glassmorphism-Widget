@@ -1,0 +1,25 @@
+/// Every widget kind the engine can render. Serialized by name into the
+/// shared native contract, so never rename a value: add new ones instead.
+enum WidgetType {
+  clock,
+  digitalClock,
+  analogClock,
+  worldClock,
+  date,
+  weather,
+  sunriseSunset,
+  calendar,
+  battery,
+  photo,
+  quote,
+  music,
+  steps,
+  compass,
+  notes,
+  system,
+  storage,
+  network,
+  deviceInfo,
+  countdown,
+  shortcut,
+}

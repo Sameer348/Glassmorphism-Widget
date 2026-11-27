@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_label_digital_clock">Horloge en verre</string>
+    <string name="widget_label_date_clock">Date et heure en verre</string>
+    <string name="widget_label_battery">Batterie en verre</string>
+    <string name="widget_description_digital_clock">L’heure sur du verre, stylisée dans Glassform.</string>
+    <string name="widget_description_date_clock">La date du jour avec l’heure.</string>
+    <string name="widget_description_battery">Niveau de batterie et état de charge.</string>
+    <string name="battery_charging">En charge</string>
+    <string name="battery_on_battery">Sur batterie</string>
+    <string name="battery_description">Batterie %1$d %%</string>
+    <string name="configure_title">Choisir un design</string>
+    <string name="configure_body">Choisissez l’un de vos designs enregistrés pour ce widget.</string>
+    <string name="configure_empty">Vous n’avez pas encore de design enregistré pour ce widget. Il utilisera l’apparence par défaut jusqu’à ce que vous en enregistriez un dans Glassform.</string>
+    <string name="configure_default">Apparence par défaut</string>
+    <string name="configure_selected">%1$s (actuel)</string>
+    <string name="configure_open_app">Ouvrez Glassform pour en créer un</string>
+    <string name="preview_weekday">SAM</string>
+    <string name="widget_label_weather">Météo en verre</string>
+    <string name="widget_description_weather">La météo d’une ville de votre choix, par MET Norway.</string>
+    <string name="weather_sunny">Ensoleillé</string>
+    <string name="weather_partly_cloudy">Partiellement nuageux</string>
+    <string name="weather_cloudy">Nuageux</string>
+    <string name="weather_rain">Pluie</string>
+    <string name="weather_snow">Neige</string>
+    <string name="weather_storm">Orage</string>
+    <string name="weather_choose_place">Choisissez un lieu dans Glassform</string>
+    <string name="weather_updating">Mise à jour…</string>
+    <string name="weather_unavailable">Météo indisponible pour le moment</string>
+    <string name="weather_updated_at">Mis à jour %1$s</string>
+    <string name="weather_high_low">Max %1$s  Min %2$s</string>
+    <string name="widget_label_calendar">Calendrier en verre</string>
+    <string name="widget_description_calendar">Aujourd’hui, le mois ou vos prochains événements.</string>
+    <string name="widget_label_photo">Photo en verre</string>
+    <string name="widget_description_photo">Les photos que vous choisissez dans Glassform.</string>
+    <string name="calendar_up_next">À venir</string>
+    <string name="calendar_allow_access">Autorisez l’accès au calendrier dans Glassform</string>
+    <string name="calendar_no_events">Aucun événement à venir</string>
+    <string name="calendar_tomorrow">Demain</string>
+    <string name="calendar_all_day">Toute la journée</string>
+    <string name="photo_choose">Choisissez des photos dans Glassform</string>
+</resources>

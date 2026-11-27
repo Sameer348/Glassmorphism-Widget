@@ -1,0 +1,36 @@
+{
+  "identifier" : "5C3E1B7A",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "6A1F0C2D",
+      "localizations" : [
+        {
+          "description" : "Unlocks premium widgets, glass styles and saving premium designs.",
+          "displayName" : "Glassform Premium",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "glassform_premium",
+      "referenceName" : "Glassform Premium",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_label_digital_clock">Reloj de cristal</string>
+    <string name="widget_label_date_clock">Fecha y hora de cristal</string>
+    <string name="widget_label_battery">Batería de cristal</string>
+    <string name="widget_description_digital_clock">La hora sobre cristal, con el estilo de Glassform.</string>
+    <string name="widget_description_date_clock">La fecha de hoy con la hora.</string>
+    <string name="widget_description_battery">Nivel de batería y estado de carga.</string>
+    <string name="battery_charging">Cargando</string>
+    <string name="battery_on_battery">Con batería</string>
+    <string name="battery_description">Batería %1$d %%</string>
+    <string name="configure_title">Elige un diseño</string>
+    <string name="configure_body">Elige uno de tus diseños guardados para este widget.</string>
+    <string name="configure_empty">Aún no tienes diseños guardados para este widget. Usará el aspecto predeterminado hasta que guardes uno en Glassform.</string>
+    <string name="configure_default">Aspecto predeterminado</string>
+    <string name="configure_selected">%1$s (actual)</string>
+    <string name="configure_open_app">Abre Glassform para diseñar uno</string>
+    <string name="preview_weekday">SÁB</string>
+    <string name="widget_label_weather">Tiempo de cristal</string>
+    <string name="widget_description_weather">El tiempo de una ciudad que eliges, de MET Norway.</string>
+    <string name="weather_sunny">Soleado</string>
+    <string name="weather_partly_cloudy">Parcialmente nublado</string>
+    <string name="weather_cloudy">Nublado</string>
+    <string name="weather_rain">Lluvia</string>
+    <string name="weather_snow">Nieve</string>
+    <string name="weather_storm">Tormenta</string>
+    <string name="weather_choose_place">Elige un lugar en Glassform</string>
+    <string name="weather_updating">Actualizando…</string>
+    <string name="weather_unavailable">El tiempo no está disponible ahora</string>
+    <string name="weather_updated_at">Actualizado %1$s</string>
+    <string name="weather_high_low">Máx. %1$s  Mín. %2$s</string>
+    <string name="widget_label_calendar">Calendario de cristal</string>
+    <string name="widget_description_calendar">Hoy, el mes o tus próximos eventos.</string>
+    <string name="widget_label_photo">Foto de cristal</string>
+    <string name="widget_description_photo">Fotos que eliges en Glassform.</string>
+    <string name="calendar_up_next">A continuación</string>
+    <string name="calendar_allow_access">Permite el acceso al calendario en Glassform</string>
+    <string name="calendar_no_events">No hay próximos eventos</string>
+    <string name="calendar_tomorrow">Mañana</string>
+    <string name="calendar_all_day">Todo el día</string>
+    <string name="photo_choose">Elige fotos en Glassform</string>
+</resources>

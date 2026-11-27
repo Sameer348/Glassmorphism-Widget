@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_label_digital_clock">ساعة زجاجية</string>
+    <string name="widget_label_date_clock">تاريخ ووقت زجاجي</string>
+    <string name="widget_label_battery">بطارية زجاجية</string>
+    <string name="widget_description_digital_clock">الوقت على الزجاج، بتصميم من Glassform.</string>
+    <string name="widget_description_date_clock">تاريخ اليوم مع الوقت.</string>
+    <string name="widget_description_battery">مستوى البطارية وحالة الشحن.</string>
+    <string name="battery_charging">قيد الشحن</string>
+    <string name="battery_on_battery">على البطارية</string>
+    <string name="battery_description">البطارية %1$d%%</string>
+    <string name="configure_title">اختيار تصميم</string>
+    <string name="configure_body">اختر أحد تصاميمك المحفوظة لهذه الأداة.</string>
+    <string name="configure_empty">لا توجد لديك تصاميم محفوظة لهذه الأداة بعد. ستستخدم المظهر الافتراضي حتى تحفظ تصميمًا في Glassform.</string>
+    <string name="configure_default">المظهر الافتراضي</string>
+    <string name="configure_selected">%1$s (الحالي)</string>
+    <string name="configure_open_app">افتح Glassform لتصميم واحد</string>
+    <string name="preview_weekday">السبت</string>
+    <string name="widget_label_weather">طقس زجاجي</string>
+    <string name="widget_description_weather">الطقس لمدينة تختارها، من MET Norway.</string>
+    <string name="weather_sunny">مشمس</string>
+    <string name="weather_partly_cloudy">غائم جزئيًا</string>
+    <string name="weather_cloudy">غائم</string>
+    <string name="weather_rain">مطر</string>
+    <string name="weather_snow">ثلج</string>
+    <string name="weather_storm">عاصفة</string>
+    <string name="weather_choose_place">اختر مكانًا في Glassform</string>
+    <string name="weather_updating">جارٍ التحديث…</string>
+    <string name="weather_unavailable">الطقس غير متاح الآن</string>
+    <string name="weather_updated_at">آخر تحديث %1$s</string>
+    <string name="weather_high_low">ع %1$s  ص %2$s</string>
+    <string name="widget_label_calendar">تقويم زجاجي</string>
+    <string name="widget_description_calendar">اليوم أو الشهر أو أحداثك القادمة.</string>
+    <string name="widget_label_photo">صورة زجاجية</string>
+    <string name="widget_description_photo">صور تختارها في Glassform.</string>
+    <string name="calendar_up_next">التالي</string>
+    <string name="calendar_allow_access">اسمح بالوصول إلى التقويم في Glassform</string>
+    <string name="calendar_no_events">لا توجد أحداث قادمة</string>
+    <string name="calendar_tomorrow">غدًا</string>
+    <string name="calendar_all_day">طوال اليوم</string>
+    <string name="photo_choose">اختر الصور في Glassform</string>
+</resources>

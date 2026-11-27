@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_label_digital_clock">Glass Clock</string>
+    <string name="widget_label_date_clock">Glass Date and Time</string>
+    <string name="widget_label_battery">Glass Battery</string>
+    <string name="widget_description_digital_clock">The time on glass, styled in Glassform.</string>
+    <string name="widget_description_date_clock">Today\'s date with the time.</string>
+    <string name="widget_description_battery">Battery level and charging status.</string>
+    <string name="battery_charging">Charging</string>
+    <string name="battery_on_battery">On battery</string>
+    <string name="battery_description">Battery %1$d%%</string>
+    <string name="configure_title">Choose a design</string>
+    <string name="configure_body">Pick one of your saved designs for this widget.</string>
+    <string name="configure_empty">You have no saved designs for this widget yet. It will use the default look until you save one in Glassform.</string>
+    <string name="configure_default">Default look</string>
+    <string name="configure_selected">%1$s (current)</string>
+    <string name="configure_open_app">Open Glassform to design one</string>
+    <string name="preview_time" translatable="false">10:09</string>
+    <string name="preview_day" translatable="false">14</string>
+    <string name="preview_weekday">SAT</string>
+    <string name="preview_battery" translatable="false">76%</string>
+    <string name="widget_label_weather">Glass Weather</string>
+    <string name="widget_description_weather">Weather for a city you choose, from MET Norway.</string>
+    <string name="weather_sunny">Sunny</string>
+    <string name="weather_partly_cloudy">Partly cloudy</string>
+    <string name="weather_cloudy">Cloudy</string>
+    <string name="weather_rain">Rain</string>
+    <string name="weather_snow">Snow</string>
+    <string name="weather_storm">Storm</string>
+    <string name="weather_choose_place">Choose a place in Glassform</string>
+    <string name="weather_updating">Updating…</string>
+    <string name="weather_unavailable">Weather unavailable right now</string>
+    <string name="weather_updated_at">Updated %1$s</string>
+    <string name="weather_high_low">H %1$s  L %2$s</string>
+    <string name="preview_weather" translatable="false">21°</string>
+    <string name="widget_label_calendar">Glass Calendar</string>
+    <string name="widget_description_calendar">Today, the month, or your next events.</string>
+    <string name="widget_label_photo">Glass Photo</string>
+    <string name="widget_description_photo">Photos you choose in Glassform.</string>
+    <string name="calendar_up_next">Up next</string>
+    <string name="calendar_allow_access">Allow calendar access in Glassform</string>
+    <string name="calendar_no_events">No upcoming events</string>
+    <string name="calendar_tomorrow">Tomorrow</string>
+    <string name="calendar_all_day">All day</string>
+    <string name="photo_choose">Choose photos in Glassform</string>
+    <string name="preview_calendar" translatable="false">14</string>
+</resources>

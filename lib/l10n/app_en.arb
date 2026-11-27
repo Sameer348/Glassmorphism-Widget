@@ -1,0 +1,586 @@
+{
+  "@@locale": "en",
+  "appTitle": "Glassform",
+  "navHome": "Home",
+  "navExplore": "Explore",
+  "navFavorites": "Favorites",
+  "navInstalled": "Installed",
+  "navSettings": "Settings",
+  "loading": "Loading",
+  "retry": "Try again",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "reset": "Reset",
+  "discard": "Discard",
+  "seeAll": "See all",
+  "goHome": "Go home",
+  "learnMore": "Learn more",
+  "browseWidgets": "Browse widgets",
+  "errorTitle": "Something went wrong",
+  "errorStorage": "Your data couldn’t be read or saved on this device. Please try again.",
+  "errorConfiguration": "This widget design couldn’t be opened.",
+  "errorNetwork": "You appear to be offline. Everything else keeps working.",
+  "errorPermission": "Permission is needed for this feature. You can change this in system settings.",
+  "errorGeneric": "Please try again.",
+  "notFoundTitle": "Not found",
+  "notFoundBody": "This page or widget doesn’t exist.",
+  "categoryClock": "Clock",
+  "categoryWeather": "Weather",
+  "categoryCalendar": "Calendar",
+  "categoryBattery": "Battery",
+  "categoryPhoto": "Photo",
+  "categoryQuote": "Quote",
+  "categoryMusic": "Music",
+  "categoryFitness": "Fitness",
+  "categorySystem": "System",
+  "categoryUtility": "Utility",
+  "sizeSmall": "Small",
+  "sizeMedium": "Medium",
+  "sizeLarge": "Large",
+  "sizeLabel": "Size",
+  "badgePremium": "Premium",
+  "badgeLocked": "Locked",
+  "badgeFree": "Free",
+  "requirementLocation": "Live weather is for a city you choose. Only that city's public coordinates are sent to MET Norway; no location permission is used.",
+  "requirementCalendar": "Can show your next events. Calendar access is asked for only when you choose the Agenda view and tap Allow. Events are read on this device and never sent anywhere.",
+  "requirementPhotos": "Shows photos you pick with the system photo picker. No photo-library permission is needed, and photos stay on this device.",
+  "requirementHealth": "Shows step data from your device’s health service. Access is requested only when you add this widget, and data never leaves your device.",
+  "requirementMediaIos": "iOS doesn’t let widgets read what other apps are playing, so on iPhone this widget shows a design preview only.",
+  "requirementMediaAndroid": "Reading what’s playing needs notification access, which you can grant or decline. Nothing is stored or sent anywhere.",
+  "widgetCount": "{count, plural, =1{1 widget} other{{count} widgets}}",
+  "@widgetCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "greetingMorning": "Good morning",
+  "greetingAfternoon": "Good afternoon",
+  "greetingEvening": "Good evening",
+  "homeSubtitle": "Design widgets that look like glass.",
+  "homeFeatured": "Featured",
+  "homeRecent": "Recently viewed",
+  "homeFavorites": "Your favorites",
+  "homeCategories": "Categories",
+  "homeRecommended": "Recommended",
+  "premiumBannerTitle": "Glassform Premium",
+  "premiumBannerBody": "More widgets, glass styles and controls. Free widgets stay free.",
+  "themesTitle": "Themes",
+  "themesSubtitle": "Appearance, accent color and default glass",
+  "searchHint": "Search widgets",
+  "filterAll": "All",
+  "filterFreeOnly": "Free only",
+  "exploreEmptyTitle": "No widgets found",
+  "exploreEmptyBody": "Try another search or category.",
+  "addFavorite": "Add to favorites",
+  "removeFavorite": "Remove from favorites",
+  "customize": "Customize",
+  "unlockWithPremium": "Unlock with Premium",
+  "previewOf": "Preview of {name}",
+  "@previewOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "installTitle": "How to add it",
+  "installStepChoose": "Choose a widget you like.",
+  "installStepCustomize": "Customize colors, glass and layout.",
+  "installStepSave": "Save your design.",
+  "installStepAddIos": "Touch and hold your Home Screen, tap Edit, then Add Widget, and pick Glassform.",
+  "installStepAddAndroid": "Touch and hold your Home Screen, tap Widgets, and pick Glassform.",
+  "installComingSoon": "Home Screen widgets for this design arrive in an upcoming update. Designs you save now will be ready for them.",
+  "editorAppearance": "Appearance",
+  "editorColors": "Colors",
+  "editorGlass": "Glass",
+  "editorTypography": "Typography",
+  "editorLayout": "Layout",
+  "editorData": "Data",
+  "editorAdvanced": "Advanced",
+  "glassStyles": "Glass styles",
+  "colorText": "Text",
+  "colorSecondaryText": "Secondary text",
+  "colorAccent": "Accent",
+  "colorTint": "Glass tint",
+  "colorGradient": "Gradient color",
+  "gradient": "Gradient",
+  "glassOpacity": "Opacity",
+  "glassBlur": "Blur",
+  "glassCornerRadius": "Corner radius",
+  "glassBorder": "Border",
+  "glassBorderOpacity": "Border opacity",
+  "glassBorderWidth": "Border width",
+  "glassShadow": "Shadow",
+  "glassShadowOpacity": "Shadow strength",
+  "fontLabel": "Font",
+  "fontSystem": "System",
+  "fontSerif": "Serif",
+  "fontMono": "Mono",
+  "fontWeightLabel": "Weight",
+  "weightLight": "Light",
+  "weightRegular": "Regular",
+  "weightMedium": "Medium",
+  "weightBold": "Bold",
+  "fontSizeLabel": "Text size",
+  "alignmentLabel": "Alignment",
+  "alignStart": "Start",
+  "alignCenter": "Center",
+  "alignEnd": "End",
+  "densityLabel": "Density",
+  "densityCompact": "Compact",
+  "densityStandard": "Standard",
+  "densityDetailed": "Detailed",
+  "iconStyleLabel": "Icons",
+  "iconOutlined": "Outlined",
+  "iconFilled": "Filled",
+  "iconHidden": "Hidden",
+  "paddingLabel": "Padding",
+  "designName": "Design name",
+  "resetToDefaults": "Reset to defaults",
+  "resetToDefaultsBody": "Restore this widget’s original look? Your design name is kept.",
+  "schemaInfo": "Configuration format v{version}",
+  "@schemaInfo": {
+    "placeholders": {
+      "version": {
+        "type": "int"
+      }
+    }
+  },
+  "premiumRequiredToSave": "This is a Premium widget. You can try every option; saving needs Premium.",
+  "designSaved": "Design saved",
+  "discardTitle": "Discard changes?",
+  "discardBody": "Your unsaved changes will be lost.",
+  "followSystem": "System",
+  "timeFormat": "Time format",
+  "time12h": "12-hour",
+  "time24h": "24-hour",
+  "showSeconds": "Show seconds",
+  "showDate": "Show date",
+  "temperatureUnit": "Temperature unit",
+  "celsius": "Celsius",
+  "fahrenheit": "Fahrenheit",
+  "showCondition": "Show condition",
+  "showHighLow": "Show high and low",
+  "showForecast": "Show forecast",
+  "calendarView": "View",
+  "calendarToday": "Today",
+  "calendarMonth": "Month",
+  "calendarAgenda": "Agenda",
+  "maxEvents": "Events shown",
+  "weekStartsMonday": "Week starts on Monday",
+  "batteryDisplay": "Display",
+  "batteryText": "Number",
+  "batteryRing": "Ring",
+  "showChargingStatus": "Show charging status",
+  "photoLayout": "Layout",
+  "photoSingle": "Single",
+  "photoCollage": "Collage",
+  "showAuthor": "Show author",
+  "rotateDaily": "New quote every day",
+  "showArtwork": "Show artwork",
+  "showControls": "Show controls",
+  "dailyGoal": "Daily step goal",
+  "showProgress": "Show progress",
+  "showLabels": "Show labels",
+  "countdownTitle": "Title",
+  "countdownDate": "Date",
+  "showDegrees": "Show degrees",
+  "noteText": "Note",
+  "shortcutLabel": "Label",
+  "favoritesEmptyTitle": "No favorites yet",
+  "favoritesEmptyBody": "Tap the heart on any widget to keep it here.",
+  "installedSubtitle": "Your saved widget designs, stored on this device.",
+  "installedEmptyTitle": "No saved designs",
+  "installedEmptyBody": "Customize a widget and save it to see it here.",
+  "lastEdited": "Edited {date}",
+  "@lastEdited": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteDesign": "Delete design",
+  "deleteDesignBody": "Delete “{name}”? This can’t be undone.",
+  "@deleteDesignBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "unreadableDesigns": "{count, plural, =1{1 saved design was made by a newer version of Glassform and can’t be opened here. It’s kept safely.} other{{count} saved designs were made by a newer version of Glassform and can’t be opened here. They’re kept safely.}}",
+  "@unreadableDesigns": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceMode": "Appearance",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "accentColor": "Accent color",
+  "accentNamed": "{palette, select, purple{Purple} blue{Blue} pink{Pink} green{Green} orange{Orange} red{Red} neutral{Neutral} other{Accent}}",
+  "@accentNamed": {
+    "placeholders": {
+      "palette": {
+        "type": "String"
+      }
+    }
+  },
+  "defaultGlassStyle": "Default glass style",
+  "defaultGlassStyleBody": "New designs start with this style. You can change it per widget in the editor.",
+  "premiumTitle": "Premium",
+  "premiumHeadline": "Make it yours",
+  "premiumActive": "Premium is active",
+  "premiumFreeForever": "Every free widget stays free. Premium adds more.",
+  "premiumBenefitWidgets": "Premium widgets such as World Clock, Forecast and Photo Collage",
+  "premiumBenefitStyles": "Extra glass styles: Aurora, Ember and Lagoon",
+  "premiumBenefitCustomization": "Save premium designs with every customization",
+  "premiumBenefitSupport": "Support an app with no ads and no tracking",
+  "premiumBuy": "Unlock Premium · {price}",
+  "@premiumBuy": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumOneTime": "One-time purchase. No subscription.",
+  "premiumUnavailable": "The store isn’t available right now. Check your connection and try again.",
+  "premiumRetry": "Try again",
+  "premiumPending": "Your purchase is pending. Premium unlocks as soon as the store confirms it.",
+  "premiumPurchaseFailed": "The purchase didn’t go through. You haven’t been charged.",
+  "premiumUnlocked": "Premium unlocked",
+  "restorePurchases": "Restore purchases",
+  "nothingToRestore": "No purchases to restore",
+  "premiumNoAds": "Glassform has no ads, now or later.",
+  "settingsGeneral": "General",
+  "settingsPrivacy": "Privacy and data",
+  "settingsAbout": "About",
+  "showIntroduction": "Show introduction again",
+  "privacyTitle": "Privacy",
+  "privacySubtitle": "No ads, no tracking, no account",
+  "resetData": "Reset app data",
+  "resetDataSubtitle": "Erase saved designs, favorites and settings from this device.",
+  "resetDataBody": "This erases all saved designs, favorites, recently viewed widgets, settings and the diagnostics log from this device. It can’t be undone.",
+  "aboutTitle": "About",
+  "licensesTitle": "Open-source licenses",
+  "aboutTagline": "Glass-style widgets, designed by you.",
+  "aboutBody": "Glassform lets you design translucent widgets with your own colors, glass and typography. It works offline, needs no account and contains no ads or tracking.",
+  "privacyIntro": "Glassform is built to work entirely on your device. Here’s exactly what this version does.",
+  "privacyNoAdsTitle": "No ads",
+  "privacyNoAdsBody": "There are no advertisements and no advertising SDKs in the app.",
+  "privacyNoTrackingTitle": "No analytics or tracking",
+  "privacyNoTrackingBody": "No analytics, telemetry, crash reporting, advertising IDs or tracking of any kind. If something goes wrong, the error is noted in a small log on this device that you can view, copy or clear under Settings → Diagnostics. Glassform never sends it anywhere.",
+  "privacyNoAccountTitle": "No account",
+  "privacyNoAccountBody": "You never need to sign up or sign in.",
+  "privacyLocalTitle": "Stored on your device",
+  "privacyLocalBody": "Widget designs, favorites, recently viewed widgets and appearance settings are stored only on this device. Your phone’s own system backup may include them if you’ve turned backup on.",
+  "privacyNetworkTitle": "Weather is the only network use",
+  "privacyNetworkBody": "Weather widgets fetch forecasts from MET Norway (api.met.no) for the city you choose. Only that city's coordinates, rounded to about 1 km, and the app's name are sent, at most about once an hour, with nothing that identifies you. Everything else works offline.",
+  "privacyPermissionsTitle": "Permissions only when needed",
+  "privacyPermissionsBody": "Glassform asks for calendar access only if you choose to show events, and it asks for nothing else. Photos are chosen with the system picker, which needs no permission, and weather uses a city you choose instead of your location. If you say no, the rest of the app keeps working.",
+  "privacyPurchasesTitle": "Purchases",
+  "privacyPurchasesBody": "Premium is bought through the App Store or Google Play, under their own privacy terms. Glassform never sees your payment details or store account. It only learns whether you own Premium, and remembers that on this device. Glassform asks the store for prices or purchases only when you open the Premium page, buy or restore. On iPhone, the system’s App Store service starts with the app, as it does for any app that offers in-app purchases.",
+  "privacyManageData": "Manage your data",
+  "diagnosticsTitle": "Diagnostics",
+  "diagnosticsSubtitle": "Errors noted on this device",
+  "diagnosticsIntro": "When something goes wrong, Glassform notes the error here so you can tell the developer if you want to. The log stays on this device and is never sent automatically. It holds no personal content: text you wrote, places, events and file names are removed. It keeps the last 50 entries for up to 30 days.",
+  "diagnosticsEmpty": "No errors recorded",
+  "diagnosticsCopy": "Copy report",
+  "diagnosticsCopied": "Report copied. Paste it wherever you choose.",
+  "diagnosticsClear": "Clear log",
+  "onboardingSkip": "Skip",
+  "onboardingNext": "Next",
+  "onboardingStart": "Get started",
+  "onboardingProgress": "Step {current} of {total}",
+  "@onboardingProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingWelcomeTitle": "Welcome to Glassform",
+  "onboardingWelcomeBody": "Beautiful, translucent widgets for your Home Screen.",
+  "onboardingGlassTitle": "Made of glass",
+  "onboardingGlassBody": "Soft blur, gentle tints and thin borders that let your wallpaper shine through.",
+  "onboardingCustomizeTitle": "Make it yours",
+  "onboardingCustomizeBody": "Tune colors, opacity, blur, fonts and layout, with a live preview as you go.",
+  "onboardingInstallTitle": "Add to your Home Screen",
+  "onboardingInstallBody": "Save a design, then add it from your Home Screen’s widget picker, the way your phone normally does.",
+  "onboardingPrivacyTitle": "Private by design",
+  "onboardingPrivacyBody": "No ads, no tracking, no account. Your designs stay on this device, and permissions are asked only when a widget needs them.",
+  "onboardingReadyTitle": "Ready when you are",
+  "onboardingReadyBody": "Explore the gallery and start designing.",
+  "previewLocalTime": "Local",
+  "weatherSunny": "Sunny",
+  "weatherPartlyCloudy": "Partly cloudy",
+  "weatherCloudy": "Cloudy",
+  "weatherRain": "Rain",
+  "weatherSnow": "Snow",
+  "weatherStorm": "Storm",
+  "previewHighLow": "H {high}  L {low}",
+  "@previewHighLow": {
+    "placeholders": {
+      "high": {
+        "type": "String"
+      },
+      "low": {
+        "type": "String"
+      }
+    }
+  },
+  "previewSunrise": "Sunrise",
+  "previewSunset": "Sunset",
+  "previewUpNext": "Up next",
+  "previewCharging": "Charging",
+  "previewOnBattery": "On battery",
+  "previewStepsGoal": "of {goal} steps",
+  "@previewStepsGoal": {
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "previewKm": "{value} km",
+  "@previewKm": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "previewDistance": "Distance",
+  "previewMinutes": "{minutes} min",
+  "@previewMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "previewActive": "Active",
+  "previewStorage": "Storage",
+  "previewGbFree": "{gb} GB free",
+  "@previewGbFree": {
+    "placeholders": {
+      "gb": {
+        "type": "int"
+      }
+    }
+  },
+  "previewGbUsedOf": "{used} of {total} GB",
+  "@previewGbUsedOf": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "previewConnected": "Connected",
+  "previewSystem": "System",
+  "previewMemory": "Memory",
+  "previewCpu": "CPU",
+  "previewCountdownDefault": "New Year",
+  "previewDaysLeft": "{days, plural, =1{day left} other{days left}}",
+  "@previewDaysLeft": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "previewNote": "Note",
+  "installAvailableAndroid": "This widget is available now. After saving, tap Add to Home Screen, or find Glassform in your launcher’s widget picker and choose your design.",
+  "addToHomeScreen": "Add to Home Screen",
+  "addToHomeScreenFallback": "Touch and hold your Home Screen, tap Widgets, and pick Glassform. You can choose this design when you add it.",
+  "onHomeScreen": "{count, plural, =1{On your Home Screen} other{On your Home Screen ({count})}}",
+  "@onHomeScreen": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteDesignPlacedBody": "Delete “{name}”? It’s on your Home Screen; that widget will switch to the default look. This can’t be undone.",
+  "@deleteDesignPlacedBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "installAvailableIos": "This widget is available now. After saving, add a Glassform widget from your Home Screen, then touch and hold it, tap Edit Widget, and choose your design.",
+  "addToHomeScreenIos": "Touch and hold your Home Screen, tap Edit, then Add Widget, and pick Glassform. Then touch and hold the widget, tap Edit Widget, and choose this design.",
+  "showSecondsIosNote": "Shown in the app preview. iPhone Home Screen widgets can't show seconds.",
+  "weatherPlace": "Place",
+  "weatherChoosePlace": "Choose a place",
+  "weatherPlaceNote": "Live weather is for the city you choose. Only that city's public coordinates are sent to MET Norway, the weather service, about once an hour at most. No location permission is used.",
+  "weatherAttribution": "Weather data from MET Norway (CC BY 4.0).",
+  "searchCities": "Search cities",
+  "noCitiesFound": "No matching cities",
+  "aboutWeatherCredit": "Weather data from MET Norway, licensed under CC BY 4.0.",
+  "photosLabel": "Photos",
+  "choosePhotos": "Choose photos",
+  "changePhotos": "{count, plural, =1{Change photo} other{Change {count} photos}}",
+  "@changePhotos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "photoPrivacyNote": "Uses the system photo picker: Glassform only receives the photos you select, with no access to your library. Copies stay on this device for the widget.",
+  "photoUnavailable": "Photo widgets aren't available on this device yet.",
+  "calendarAccessTitle": "Calendar access",
+  "calendarAccessExplain": "To show your upcoming events, the widget reads your calendars on this device. Event details are never stored by Glassform or sent anywhere. You can turn this off at any time in system settings.",
+  "calendarAccessGranted": "Allowed. Your next events show in the widget.",
+  "calendarAccessDenied": "Not allowed. The widget shows the date only. You can allow access in system settings.",
+  "calendarAccessNeeded": "Needed only to show events. Today and Month views work without it.",
+  "calendarAccessUnavailable": "Calendar events aren't available on this device yet.",
+  "allowCalendarAccess": "Allow calendar access",
+  "notNow": "Not now",
+  "continueLabel": "Continue",
+  "placedTitle": "On your Home Screen",
+  "placedIosNote": "To change a widget's design, touch and hold it on your Home Screen and tap Edit Widget.",
+  "savedDesignsTitle": "Saved designs",
+  "defaultLook": "Default look",
+  "changeDesign": "Change",
+  "chooseDesignFor": "Design for {kind}",
+  "@chooseDesignFor": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "kindClock": "Glass Clock",
+  "kindDateTime": "Glass Date and Time",
+  "kindBattery": "Glass Battery",
+  "kindWeather": "Glass Weather",
+  "kindCalendar": "Glass Calendar",
+  "kindPhoto": "Glass Photo",
+  "catalogClockMinimalDigitalName": "Minimal Digital",
+  "catalogClockMinimalDigitalDescription": "A quiet, thin-weight time readout.",
+  "catalogClockLargeDigitalName": "Large Digital",
+  "catalogClockLargeDigitalDescription": "Big, bold hours and minutes you can read across a room.",
+  "catalogClockGlassDigitalName": "Glass Digital",
+  "catalogClockGlassDigitalDescription": "Time on a frosted gradient pane.",
+  "catalogClockElegantName": "Elegant Clock",
+  "catalogClockElegantDescription": "Serif time with a refined date line.",
+  "catalogClockAnalogName": "Analog",
+  "catalogClockAnalogDescription": "A clean dial with slender hands.",
+  "catalogClockDateTimeName": "Date + Time",
+  "catalogClockDateTimeDescription": "Today’s date stacked with the current time.",
+  "catalogClockWorldName": "World Clock",
+  "catalogClockWorldDescription": "Your time alongside the cities you care about.",
+  "catalogWeatherCurrentName": "Current Weather",
+  "catalogWeatherCurrentDescription": "Conditions and temperature at a glance.",
+  "catalogWeatherTemperatureName": "Weather + Temperature",
+  "catalogWeatherTemperatureDescription": "A large temperature with today’s high and low.",
+  "catalogWeatherForecastName": "Forecast",
+  "catalogWeatherForecastDescription": "The next five days in one row.",
+  "catalogWeatherMinimalName": "Minimal Weather",
+  "catalogWeatherMinimalDescription": "Just an icon and a number.",
+  "catalogWeatherSunName": "Sunrise & Sunset",
+  "catalogWeatherSunDescription": "When the day begins and ends.",
+  "catalogCalendarTodayName": "Today",
+  "catalogCalendarTodayDescription": "The day and date, beautifully set.",
+  "catalogCalendarMonthName": "Month",
+  "catalogCalendarMonthDescription": "The whole month with today highlighted.",
+  "catalogCalendarUpcomingName": "Upcoming Events",
+  "catalogCalendarUpcomingDescription": "Your next events from your calendars.",
+  "catalogCalendarDateName": "Calendar + Date",
+  "catalogCalendarDateDescription": "Today’s date beside your next events.",
+  "catalogBatteryPercentageName": "Battery Percentage",
+  "catalogBatteryPercentageDescription": "Remaining charge as a crisp number.",
+  "catalogBatteryRingName": "Battery Ring",
+  "catalogBatteryRingDescription": "Charge drawn as a glowing ring.",
+  "catalogBatteryChargingName": "Battery + Charging",
+  "catalogBatteryChargingDescription": "Charge level with charging status.",
+  "catalogPhotoSingleName": "Single Photo",
+  "catalogPhotoSingleDescription": "One favorite photo framed in glass.",
+  "catalogPhotoCollageName": "Photo Collage",
+  "catalogPhotoCollageDescription": "Four photos in a soft grid.",
+  "catalogQuoteDailyName": "Daily Quote",
+  "catalogQuoteDailyDescription": "A new line of encouragement every day.",
+  "catalogQuoteMinimalName": "Minimal Quote",
+  "catalogQuoteMinimalDescription": "Words only, nothing else.",
+  "catalogMusicNowPlayingName": "Now Playing",
+  "catalogMusicNowPlayingDescription": "Track details with playback controls.",
+  "catalogMusicAlbumArtName": "Album Art",
+  "catalogMusicAlbumArtDescription": "Cover art front and center.",
+  "catalogFitnessStepsName": "Steps",
+  "catalogFitnessStepsDescription": "Today’s steps toward your goal.",
+  "catalogFitnessActivityName": "Activity Summary",
+  "catalogFitnessActivityDescription": "Steps, distance and active minutes together.",
+  "catalogSystemStorageName": "Storage",
+  "catalogSystemStorageDescription": "How much space is left on your device.",
+  "catalogSystemDeviceInfoName": "Device Info",
+  "catalogSystemDeviceInfoDescription": "Model and OS version, read on-device.",
+  "catalogSystemNetworkName": "Network",
+  "catalogSystemNetworkDescription": "Connection type and signal.",
+  "catalogSystemMonitorName": "System Monitor",
+  "catalogSystemMonitorDescription": "Memory use, plus CPU where the platform allows it.",
+  "catalogUtilityCountdownName": "Countdown",
+  "catalogUtilityCountdownDescription": "Days left until a date that matters.",
+  "catalogUtilityCompassName": "Compass",
+  "catalogUtilityCompassDescription": "A glass compass dial.",
+  "catalogUtilityNotesName": "Notes",
+  "catalogUtilityNotesDescription": "A short note pinned to your Home Screen.",
+  "catalogUtilityShortcutName": "Shortcut",
+  "catalogUtilityShortcutDescription": "One tap to open Glassform.",
+  "glassStyleFrost": "Frost",
+  "glassStyleClear": "Clear",
+  "glassStyleSmoke": "Smoke",
+  "glassStyleMilk": "Milk",
+  "glassStyleAurora": "Aurora",
+  "glassStyleEmber": "Ember",
+  "glassStyleLagoon": "Lagoon",
+  "samplePlace": "Lisbon",
+  "sampleEvent1": "Design review",
+  "sampleEvent2": "Lunch with Sam",
+  "sampleEvent3": "Yoga",
+  "sampleEvent4": "Book club",
+  "sampleQuote": "Small steps, taken daily, become the path.",
+  "sampleDevice": "Phone",
+  "sampleNote": "Water the plants\nCall mom\nFinish sketch",
+  "colorWhite": "White",
+  "colorLightGray": "Light gray",
+  "colorGray": "Gray",
+  "colorCharcoal": "Charcoal",
+  "colorBlack": "Black",
+  "colorViolet": "Violet",
+  "colorBlue": "Blue",
+  "colorSky": "Sky blue",
+  "colorGreen": "Green",
+  "colorLime": "Lime",
+  "colorYellow": "Yellow",
+  "colorOrange": "Orange",
+  "colorRed": "Red",
+  "colorPink": "Pink",
+  "colorSwatchLabel": "{setting}: {color}",
+  "@colorSwatchLabel": {
+    "placeholders": {
+      "setting": {
+        "type": "String"
+      },
+      "color": {
+        "type": "String"
+      }
+    }
+  }
+}
